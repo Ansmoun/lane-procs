@@ -1,9 +1,12 @@
 # lane-procs
 
-Aplicación para [LaneTK](https://github.com/Ansmoun/lanetk). Forma parte del
-ecosistema del entorno [Lane](https://github.com/Ansmoun/lane) pero es
-autónoma: puede instalarse sin el entorno completo, siempre que LaneTK
-esté presente.
+Gestor de procesos para [LaneTK](https://github.com/Ansmoun/LaneTK).
+Lista de procesos ordenable por columna, con filtro por nombre y menú
+contextual para enviar señales (`TERM`, `KILL`, `STOP`, `CONT`).
+
+Forma parte del ecosistema del entorno
+[Lane](https://github.com/Ansmoun/Lane) pero es autónoma: puede
+instalarse sin el entorno completo, siempre que LaneTK esté presente.
 
 ## Requisitos
 
@@ -24,6 +27,14 @@ sudo tools/install.sh
 ```sh
 /opt/lane-procs/run app.lua
 ```
+
+O desde el working tree:
+
+```sh
+./run app.lua
+```
+
+La ventana se cierra con `Escape`.
 
 ## Licencia
 
